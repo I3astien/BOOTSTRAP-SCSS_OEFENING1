@@ -1,0 +1,10 @@
+header {
+  position: relative;
+  z-index: 1000;
+  background: white;
+
+  @media (max-width: $screen-lg-max) {
+    position: sticky;
+    top: 0;
+  }
+}

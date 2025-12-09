@@ -1,0 +1,9 @@
+.bottom-image-container {
+  display: flex;
+  justify-content: end;
+  padding-bottom: 30px;
+
+  .bottom-image {
+    height: 90px;
+  }
+}

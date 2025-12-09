@@ -1,0 +1,107 @@
+.capabilities {
+  padding: 80px 0;
+
+  .capabilities__content {
+    @media (min-width: $screen-lg-max) {
+      padding-right: 2rem;
+    }
+  }
+
+  .capabilities__title {
+    margin-bottom: 1rem;
+    font-family: $font-secondary;
+    font-size: clamp(32px, 4vw, 48px);
+    font-weight: 600;
+    line-height: 1.1;
+    color: $color-secondary;
+  }
+
+  .capabilities__description {
+    margin-bottom: 3rem;
+    font-family: $font-primary;
+    font-size: clamp(16px, 1.5vw, 18px);
+    line-height: 1.6;
+    color: $color-quinary;
+
+    @media (max-width: $screen-md-max) {
+      margin-bottom: 2rem;
+    }
+  }
+
+  .capabilities__list {
+    display: flex;
+    flex-direction: column;
+    gap: 2rem;
+
+    hr {
+      margin: 0;
+      border: 1px solid $color-secondary;
+      opacity: 1;
+    }
+
+    @media (max-width: $screen-md-max) {
+      gap: 1.5rem;
+    }
+  }
+
+  .capabilities__item {
+    display: flex;
+    align-items: flex-start;
+    gap: 1.5rem;
+
+    p {
+      flex: 1;
+      margin: 0;
+      font-family: $font-primary;
+      font-size: clamp(14px, 1.2vw, 16px);
+      line-height: 1.6;
+      color: $color-secondary;
+    }
+  }
+
+  .capabilities__icon {
+    flex-shrink: 0;
+    width: 50px;
+    height: 50px;
+    border-radius: 8px;
+
+    @media (max-width: $screen-sm-max) {
+      width: 40px;
+      height: 40px;
+    }
+  }
+
+  .capabilities__icon--fire {
+    background-color: #ffd700;
+  }
+
+  .capabilities__icon--solar {
+    background-color: $color-tertiary;
+  }
+
+  .capabilities__icon--grant {
+    background-color: #90ee90;
+  }
+
+  .capabilities__image-placeholder {
+    width: 100%;
+    height: 100%;
+    min-height: 550px;
+    background: linear-gradient(135deg, #e0e0e0 0%, #f5f5f5 100%);
+    border-radius: 1rem;
+
+    @media (min-width: calc($screen-lg-max + 1px)) {
+      max-width: 400px;
+      max-height: 700px;
+    }
+
+    @media (max-width: $screen-lg-max) {
+      margin-left: 0;
+      margin-top: 0;
+    }
+
+    @media (max-width: $screen-md-max) {
+      min-height: 575px;
+    }
+  }
+}

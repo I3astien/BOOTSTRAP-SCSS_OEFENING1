@@ -1,0 +1,37 @@
+$outline-color: #000;
+$fill-color: #000;
+
+.logo {
+  display: flex;
+  align-items: center;
+
+  .icon-wrap {
+    display: flex;
+    align-items: center;
+
+    img {
+      margin: 6px 0 0 2px;
+      height: 18.3px;
+    }
+
+    &:hover {
+      .icon svg .fill-anim {
+        width: 32px;
+      }
+    }
+
+    .icon {
+      svg {
+        margin-top: 2.45px;
+        --outline-color: #{$outline-color};
+        --fill-color: #{$fill-color};
+
+        .fill-anim {
+          fill: var(--fill-color);
+          transform-origin: bottom left;
+          transition: width 0.3s ease;
+        }
+      }
+    }
+  }
+}

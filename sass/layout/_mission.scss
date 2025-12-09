@@ -1,0 +1,50 @@
+.mission {
+  font-family: $font-primary;
+  color: #000;
+  background-color: $color-tertiary;
+
+  .container {
+    .mission-text {
+      display: block;
+      align-items: center;
+      flex-wrap: wrap;
+      padding: 23.5px 0;
+      font-size: 1.5rem;
+      letter-spacing: 0.4px;
+      word-spacing: 2px;
+
+      @media only screen and (max-width: $screen-sm-max) {
+        font-size: 1.2rem;
+        letter-spacing: 0.2px;
+        word-spacing: 1px;
+      }
+
+      @media only screen and (max-width: $screen-xs-max) {
+        font-size: 0.9rem;
+        letter-spacing: -0.2px;
+        word-spacing: -1px;
+      }
+
+      span {
+        display: inline-flex;
+        align-items: center;
+        margin: 0 0.5em;
+        white-space: normal;
+        vertical-align: middle;
+
+        img {
+          width: auto;
+          height: 1.65em;
+
+          @media only screen and (max-width: $screen-sm-max) {
+            height: 1.4em;
+
+            @media (max-width: $screen-xs-max) {
+              height: 1.2em;
+            }
+          }
+        }
+      }
+    }
+  }
+}

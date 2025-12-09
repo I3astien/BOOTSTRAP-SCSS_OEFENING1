@@ -1,0 +1,22 @@
+.cap {
+  :first-letter {
+    text-transform: capitalize;
+  }
+}
+
+.upper {
+  font-weight: 600;
+  text-transform: uppercase;
+}
+
+.grey {
+  color: $color-quinary;
+  font-weight: 600;
+  line-height: 1;
+  letter-spacing: -0.04em;
+  margin-bottom: 5px;
+}
+
+.bg-quin {
+  background-color: $color-quinary;
+}

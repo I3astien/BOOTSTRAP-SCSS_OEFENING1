@@ -1,0 +1,56 @@
+.card-pair {
+  padding: 0 0 20px;
+
+  .card-pair__card {
+    position: relative;
+    display: flex;
+    flex-direction: column;
+    min-height: 575px;
+    margin-top: 20px;
+    padding: 2rem;
+    font-family: $font-primary;
+    color: $color-secondary;
+    border: solid 3px $color-secondary;
+    border-radius: 1rem;
+    overflow: hidden;
+
+    .background {
+      position: absolute;
+      inset: 0;
+      z-index: -1;
+
+      img {
+        width: 100%;
+        height: 100%;
+        object-fit: cover;
+      }
+    }
+
+    .top-content {
+      margin-bottom: 1rem;
+      font-size: clamp(16px, 1.25vw, 20px);
+      font-weight: bold;
+
+      h2 {
+        font-size: clamp(24px, 4vw, 40px);
+        margin: 2px 0;
+      }
+    }
+
+    .title {
+      font-size: clamp(18px, 2vw, 24px);
+      font-weight: 600;
+    }
+
+    .body {
+      margin-top: auto;
+      font-size: clamp(16px, 1.25vw, 20px);
+      line-height: 1.6;
+      color: $color-quinary;
+
+      span {
+        color: $color-secondary;
+      }
+    }
+  }
+}
